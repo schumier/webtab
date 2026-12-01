@@ -1,0 +1,26 @@
+﻿Category,Information Required,RPT001 - Transaction,RPT001 - Comments,RPT002 - Commentary
+General,File name / purpose,Manual transaction,Portfolio comments,Dashboard commentary
+General,File provider,Manager,Manager,Analyst
+General,Mandatory / Optional,Mandatory,Optional,Optional
+Submission,Submission method,Shared folder,Shared folder,Shared folder
+Submission,Submission frequency,Monthly,Ad hoc,Monthly
+Submission,Submission deadline,T+3 working days,TBD,TBD
+Submission,File naming convention,TRX_Manager_YYYYMM,CMT_Manager_YYYYMM,CMT_Report_YYYYMM
+Submission,Folder structure,Month / Manager,Month / Manager,Month / Report
+Submission,Expected number of files,50,50,1
+Template,Template generation,Manual Excel,NPrinting,Qlik native export
+Template,File format,XLSX,XLSX,XLSX
+Template,Worksheet name,Transaction,Portfolio,Commentary
+Template,Header / Data starting row,1 / 2,TBD,1 / 2
+Template,Template reference,MF001,MF002,MF003
+Validation,Unique record key,Month + Manager + CIF,Month + Manager + CIF + Product,Month + Sheet + Section + Scope
+Validation,Data quality rules,Refer to appendix,Refer to appendix,Refer to appendix
+Validation,Business validation rules,Manager-CIF mapping,Valid portfolio records,Valid commentary section
+Processing,Ingestion frequency,Monthly,Daily,Daily
+Processing,Resubmission method,Replace,Upsert,Upsert
+Processing,Partial file acceptance,No,TBD,TBD
+Integration,Target dataset,Portfolio,Portfolio comments,Dashboard comments
+Integration,Integration granularity,CIF,CIF + Product,Sheet / Section
+Security,Access restriction,Manager level,Manager level,Report level
+Exception,Missing / Invalid file handling,Notify / Reject,Retain previous,Retain previous
+Retention,Retention period,Common policy,Common policy,Common policy
